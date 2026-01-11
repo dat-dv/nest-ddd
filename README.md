@@ -26,7 +26,7 @@ src/modules/todo/
 
 ## Docs
 
-- [DDD Concepts](./docs/notes/01-ddd-concepts.md)
+- [DDD Concepts](./docs/notes/ddd-concept.md)
 - [Questions](./docs/notes/QUESTIONS.md)
 
 ## Commands
