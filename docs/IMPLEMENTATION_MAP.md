@@ -75,3 +75,37 @@ Learning Notes
       ::icon(fa fa-plug)
       Modules Wiring
       Dependency Injection Setup
+
+```
+
+## 🌳 Text Version (Dễ đọc)
+
+**START: NestJS DDD Project**
+│
+├── **Phase 0: Setup** ✅
+│   ├── Init Project (Nest CLI + MikroORM)
+│   └── Architecture: **Module-First** (Selected)
+│
+├── **Phase 1: Domain Layer** ✅
+│   ├── 1.1 Todo Entity
+│   ├── 1.2 Repository Interface
+│   │   └── Decision: **Interface** vs Direct ORM (Selected Interface for DDD)
+│   └── 1.3 Domain Events
+│       └── Decision: **Skip** (Selected for simplicity)
+│
+├── **Phase 2: Infrastructure** 🚧 (Current)
+│   ├── 2.1 Database Config
+│   │   └── Decision: **SQLite** (Selected for Dev)
+│   ├── 2.2 Repository Impl ✅
+│   │   └── Decision: **EntityManager** vs EntityRepository (Selected Manager)
+│   └── 2.3 Migration (NEXT STEP 🔴)
+│
+├── **Phase 3: Application** (Pending)
+│   └── Use Cases (Create, Get, Update...)
+│
+├── **Phase 4: Presentation** (Pending)
+│   └── Controllers
+│
+└── **Phase 5: Integration** (Pending)
+    └── Module Setup
+```
