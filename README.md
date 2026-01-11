@@ -62,11 +62,23 @@ src/
 - **Language**: TypeScript
 - **Validation**: class-validator
 
-## 📖 Git Commits - Learning Steps
+## 📖 Learning Path
 
-Mỗi commit đại diện cho một bước học:
+**📋 [Xem Commit Tree đầy đủ](./docs/COMMIT_TREE.md)** - Roadmap chi tiết với ~25 steps
 
-1. ✅ `chore: initial NestJS project setup with MikroORM` - Setup ban đầu
+### Current Progress: Phase 0 ✅
+
+1. ✅ `chore: initial NestJS project setup with MikroORM`
+2. ✅ `docs: add comprehensive README with DDD architecture explanation`
+3. ✅ `docs: add DDD core concepts notes`
+4. ✅ `docs: add commit tree roadmap for DDD learning journey`
+
+**Next Step:** Phase 1.1 - Create Todo Entity
+
+## 📚 Learning Resources
+
+- **[DDD Concepts](./docs/notes/01-ddd-concepts.md)** - Core concepts ngắn gọn
+- **[Commit Tree](./docs/COMMIT_TREE.md)** - Roadmap học tập chi tiết
 
 ## 🔧 Commands
 
